@@ -60,7 +60,7 @@ feat: added validation on teaser form
 fix: corrected dealer selection logic  
 
 
-###3. Push and Pull Request
+### 3. Push and Pull Request
 Dev pushes the branch and opens a Pull Request (PR) to staging.
 PR title format:
 [FEATURE] Ticket #[number] - Short Description
