@@ -136,9 +136,6 @@ Brief description of the change.
 - [ ] Cross-browser tested
 - [ ] Form validations confirmed
 
-### Notes
-Additional comments if any.
-
 ### Communication Flow
 * Dev → QA: Ping on Notion/Slack when PR is ready for review.
 * QA → Dev: Comment directly on PR for issues or approval.
