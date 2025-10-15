@@ -87,3 +87,59 @@ QA updates the Wiki > QA Test Logs page with:
 * Link to merged PR
 * Notes or known issues
 
+
+### 🚨 Code Red Workflow (Emergency Fixes)
+### 1. Trigger
+A Code Red is declared when an urgent production issue occurs that directly affects live site functionality (e.g., validation errors, broken forms, or incorrect page data).
+
+### 2. Hotfix Branch Creation
+Dev creates a branch from main:
+git checkout main  
+git pull  
+git checkout -b hotfix/[short-description]
+
+
+### 3. Development & Immediate Patch
+Dev implements the fix and commits changes clearly:
+hotfix: reattached missing validation script on teaser form
+
+### 4. QA Validation
+QA pulls the hotfix branch or tests via the hotfix deployment link.
+QA validates only the affected area, ensuring no other impact.
+If passed, QA leaves an approval note in the PR.
+
+### 5. Merge & Deployment
+Dev merges the hotfix branch directly into main.
+Deploy immediately to production.
+Optionally merge the same fix into staging to keep environments in sync.
+
+### 6. Post-Incident Actions
+QA documents the issue under Wiki > Code Red Log, including:
+Root Cause
+Resolution Steps
+Date and Responsible Person
+Prevention Recommendations
+Dev ensures the same issue is not recurring in future releases.
+
+### 🗂 Communication & Documentation
+### Pull Request Template
+
+### Summary
+Brief description of the change.
+
+### Linked Ticket
+[TICKET-ID or Link]
+
+### QA Checklist
+- [ ] Functional test passed
+- [ ] Regression tested
+- [ ] Cross-browser tested
+- [ ] Form validations confirmed
+
+### Notes
+Additional comments if any.
+
+### Communication Flow
+* Dev → QA: Ping on Notion/Slack when PR is ready for review.
+* QA → Dev: Comment directly on PR for issues or approval.
+* After Merge: Dev confirms deployment link to QA for post-release check.
