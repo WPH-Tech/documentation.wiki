@@ -23,10 +23,10 @@ It covers:
 
 **Recommended Branch Setup**
 
-main → Production-ready code
-staging → For QA testing and pre-release validation
-feature/[ticket-number]-[short-title] → For new features or enhancements
-hotfix/[issue-name] → For Code Red / urgent fixes
+* main → Production-ready code
+* staging → For QA testing and pre-release validation
+* feature/[ticket-number]-[short-title] → For new features or enhancements
+* hotfix/[issue-name] → For Code Red / urgent fixes
 
 **Naming Conventions**
 - Use lowercase and hyphens (`-`) for multi-word branches.  
